@@ -1,0 +1,132 @@
+body {
+  margin: 0;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: radial-gradient(circle at 20% 20%, #2c2c54, transparent 25%),
+              radial-gradient(circle at 80% 80%, #40407a, transparent 25%),
+              #1e272e;
+  background-size: cover;
+  font-family: 'Inter', sans-serif;
+  color: white;
+}
+
+.card{
+    background: none;
+    color: white;
+    font-family: 'Inter', sans-serif;
+}
+
+.reminder-box {
+  background: rgba(255, 255, 255, 0.05); /* glassy effect */
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border-radius: 1rem;
+  padding: 2rem;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.4);
+  color: #f1f1f1;
+  text-align: center;
+}
+
+.reminder-btn {
+  background: linear-gradient(135deg, #6c63ff, #4e54c8);
+  border: none;
+  border-radius: 0.5rem;
+  padding: 0.75rem 1.5rem;
+  color: #fff;
+  font-size: 1rem;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+.reminder-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.5);
+}
+.reminder-input {
+  background: rgba(255, 255, 255, 0.05); /* match frosted box */
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  color: #f1f1f1;
+  border-radius: 0.75rem;
+  padding: 0.75rem 1rem;
+  transition: all 0.3s ease;
+}
+.reminder-input::placeholder {
+  color: rgba(255, 255, 255, 0.6);
+}
+.reminder-input:focus {
+  background: rgba(255, 255, 255, 0.1);
+  border-color: #6c63ff; /* subtle highlight */
+  box-shadow: 0 0 10px rgba(108, 99, 255, 0.6);
+  color: #fff;
+}
+
+.reminder-btn{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: rgba(255, 255, 255, 0.05);
+    border-radius: 50%;
+    border: none;
+    padding: 0.75rem 1.2rem;
+    width: 48px;
+    height: 48px;
+    font-size: 1.2rem;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+    
+}
+.reminder-btn:hover {
+   background: rgba(255, 255, 255, 0.1);
+  border-color: #6c63ff;
+  color: #6c63ff;
+  box-shadow: 0 0 10px rgba(108, 99, 255, 0.6);
+}
+@keyframes pulse {
+  0% { box-shadow: 0 0 0 0 rgba(108, 99, 255, 0.6); }
+  70% { box-shadow: 0 0 0 12px rgba(108, 99, 255, 0); }
+  100% { box-shadow: 0 0 0 0 rgba(108, 99, 255, 0); }
+}
+
+/* .reminder-btn {
+  animation: pulse 2s infinite;
+} */
+.reminder-item{
+  /* justify-content: space-between; */
+  align-items: center;
+  background: #1e1e1e; /* same dark tone */
+  color: #f8f9fa;
+  padding: 0.5rem 1rem;
+  border-radius: 8px;
+  margin-bottom: 0.5rem;
+  align-items: flex-start; /* align items from the top */
+}
+.reminder-item span {
+  flex: 1;
+  text-align: left;        /* force text to align left */
+  white-space: normal;
+  word-break: break-word;
+  overflow-wrap: anywhere;
+}
+/* .reminder-item .remove-btn {
+  margin-right: 0.75rem;
+} */
+
+.circle-btn i {
+  font-size: 0.9rem;          /* smaller icon */
+}
+
+.circle-btn{
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  border: 2px solid #f8f9fa;  /* white ring */
+  background: transparent;
+  cursor: pointer;
+  margin-top: 0.2rem; 
+  margin-right: 0.75rem;
+  transition: all 0.3s ease;
+}
+.circle-btn.checked {
+    border-color: #198754; /* Bootstrap green */
+    background: #198754;
+    color: white;
+  }
